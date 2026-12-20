@@ -1,0 +1,245 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #fff;
+  color: #000;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 18px;
+}
+
+body {
+  margin: 0;
+  line-height: 1.7;
+}
+
+.site-layout {
+  width: min(112rem, calc(100% - 2rem));
+  margin-inline: auto;
+  padding: 3rem 3rem 0;
+}
+
+#about h1 {
+  text-align: center;
+}
+
+.about-content {
+  display: grid;
+  width: min(52rem, 100%);
+  margin-inline: auto;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  align-items: start;
+}
+
+.about-portrait {
+  width: 12rem;
+  max-width: 100%;
+  justify-self: end;
+  margin: 0;
+}
+
+.about-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.about-portrait figcaption {
+  font-size: 0.8rem;
+}
+
+summary {
+  cursor: pointer;
+}
+
+summary:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 3px;
+}
+
+main {
+  padding-block: 1rem 3rem;
+}
+
+section + section {
+  margin-top: 4rem;
+}
+
+.project-grid,
+.additional-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.project-grid {
+  align-items: start;
+}
+
+.project-card,
+.additional-card {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid #000;
+}
+
+.project-thumbnail {
+  margin: 0 0 1rem;
+}
+
+.project-carousel {
+  position: relative;
+  min-width: 0;
+  margin-bottom: 1rem;
+}
+
+.carousel-state {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.carousel-state:focus-visible ~ .carousel-track {
+  outline: 2px solid #000;
+  outline-offset: 3px;
+}
+
+.carousel-track {
+  display: grid;
+}
+
+.carousel-slide {
+  display: none;
+  grid-area: 1 / 1;
+  margin: 0;
+  min-width: 0;
+}
+
+.carousel-state[data-slide="1"]:checked ~ .carousel-track .carousel-slide:nth-child(1),
+.carousel-state[data-slide="2"]:checked ~ .carousel-track .carousel-slide:nth-child(2),
+.carousel-state[data-slide="3"]:checked ~ .carousel-track .carousel-slide:nth-child(3) {
+  display: block;
+}
+
+.carousel-image {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 1fr) 1.5rem;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.project-thumbnail img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.project-thumbnail figcaption {
+  font-size: 0.8rem;
+}
+
+.carousel-arrow {
+  display: grid;
+  place-items: center;
+  color: #000;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.project-details {
+  margin-top: 0.75rem;
+}
+
+.project-details summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  list-style: none;
+  font-weight: bold;
+}
+
+.project-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.project-details summary::after {
+  content: "↓";
+}
+
+.project-details[open] summary::after {
+  content: "↑";
+}
+
+.project-card h3,
+.additional-card h3 {
+  margin-top: 0;
+}
+
+.plain-list {
+  padding-left: 1.25rem;
+}
+
+a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+a:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 3px;
+}
+
+footer {
+  padding-block: 1rem 2rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 60rem) {
+  .site-layout {
+    width: calc(100% - 2rem);
+    padding: 1rem 1.5rem 0;
+  }
+
+  main {
+    padding-block: 1rem 2rem;
+  }
+
+  section + section {
+    margin-top: 3rem;
+  }
+
+  footer {
+    padding-block: 1rem 2rem;
+  }
+}
+
+@media (max-width: 48rem) {
+  .about-content {
+    grid-template-columns: 1fr;
+  }
+
+  .about-portrait {
+    justify-self: center;
+  }
+
+  .project-grid,
+  .additional-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 34rem) {
+  .project-grid,
+  .additional-grid {
+    grid-template-columns: 1fr;
+  }
+}

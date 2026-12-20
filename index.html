@@ -1,4 +1,214 @@
----
-layout: default
----
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="[TODO]">
+  <title>Ella | Personal Tech Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-layout">
+    <main>
+    <section id="about" aria-labelledby="about-title">
+      <h1 id="about-title">Welcome to My Portfolio</h1>
+      <div class="about-content">
+        <figure class="about-portrait">
+          <img src="img/about/ella-about-pic.png" alt="Girl sitting at a desk and half smiling.">
+        </figure>
+        <div>
+          <p><strong>Who I am:</strong> Ella Vu. Computer Science Major.</p>
+          <p><strong>What I do:</strong> Mix ideas, Meet People, Make things!</p>
+          <p><strong>What I've done:</strong> Contribute to projects in accessibility, healthcare, community outreach, energy data, and hopefully more to come.</p>
+          <p><strong>What I Enjoy:</strong>Working on small, collaborative team on projects that help people.</p>
+
+          <ul class="plain-list">
+            <li>LinkedIn: [TODO]</li>
+            <li>GitHub: [TODO]</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured-projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Featured Projects</h2>
+
+      <div class="project-grid">
+      <article class="project-card">
+        <h3>Develop for Good (Leventar): Client Web Project</h3>
+        <div class="project-carousel" role="radiogroup" aria-label="Leventar project images">
+          <input class="carousel-state" type="radio" name="leventar-images" id="leventar-state-1" data-slide="1" aria-label="Image 1 of 3" checked>
+          <input class="carousel-state" type="radio" name="leventar-images" id="leventar-state-2" data-slide="2" aria-label="Image 2 of 3">
+          <input class="carousel-state" type="radio" name="leventar-images" id="leventar-state-3" data-slide="3" aria-label="Image 3 of 3">
+          <div class="carousel-track">
+            <figure class="project-thumbnail carousel-slide">
+              <div class="carousel-image">
+                <label class="carousel-arrow" for="leventar-state-3" aria-label="Show previous Leventar image">←</label>
+                <img src="assets/leventar-thumb.png" alt="[TODO]">
+                <label class="carousel-arrow" for="leventar-state-2" aria-label="Show next Leventar image">→</label>
+              </div>
+            </figure>
+            <figure class="project-thumbnail carousel-slide">
+              <div class="carousel-image">
+                <label class="carousel-arrow" for="leventar-state-1" aria-label="Show previous Leventar image">←</label>
+                <img src="img/portfolio/Leventar1.gif" alt="[TODO]">
+                <label class="carousel-arrow" for="leventar-state-3" aria-label="Show next Leventar image">→</label>
+              </div>
+            </figure>
+            <figure class="project-thumbnail carousel-slide">
+              <div class="carousel-image">
+                <label class="carousel-arrow" for="leventar-state-2" aria-label="Show previous Leventar image">←</label>
+                <img src="img/portfolio/Leventar2.gif" alt="[TODO]">
+                <label class="carousel-arrow" for="leventar-state-1" aria-label="Show next Leventar image">→</label>
+              </div>
+            </figure>
+          </div>
+        </div>
+        <p><strong>Frontend web work for a client in a 10-week Agile sprint, with weekly demos.</strong></p>
+        <details class="project-details">
+          <summary>See More</summary>
+          <p><strong>My role, team size, timeline:</strong> Student Software Engineer (frontend-focused), team of 8, 10 weeks.</p>
+          <h4>What I did</h4>
+          <ul>
+            <li>Worked in an Agile/Scrum team to build and improve the client's web infrastructure.</li>
+            <li>Presented new features and progress to the client every week.</li>
+            <li>Partnered with UI/UX designers on modular components, aimed at reducing user friction.</li>
+          </ul>
+          <p><strong>Result:</strong> The client received feedback and redesign templates for SEO.</p>
+          <p><strong>What I'd do differently:</strong> Measure the friction I was trying to reduce, for example with a quick test with real users before and after a change.</p>
+          <p><strong>Link:</strong> [TODO]</p>
+        </details>
+      </article>
+
+      <article class="project-card">
+        <h3>AmazonNext Design Challenge: Freshness Scanner</h3>
+        <div class="project-carousel" role="radiogroup" aria-label="Freshness Scanner project images">
+          <input class="carousel-state" type="radio" name="freshness-images" id="freshness-state-1" data-slide="1" aria-label="Image 1 of 2" checked>
+          <input class="carousel-state" type="radio" name="freshness-images" id="freshness-state-2" data-slide="2" aria-label="Image 2 of 2">
+          <div class="carousel-track">
+            <figure class="project-thumbnail carousel-slide">
+              <div class="carousel-image">
+                <label class="carousel-arrow" for="freshness-state-2" aria-label="Show previous Freshness Scanner image">←</label>
+                <img src="img/portfolio/Freshness1.png" alt="[TODO]">
+                <label class="carousel-arrow" for="freshness-state-2" aria-label="Show next Freshness Scanner image">→</label>
+              </div>
+            </figure>
+            <figure class="project-thumbnail carousel-slide">
+              <div class="carousel-image">
+                <label class="carousel-arrow" for="freshness-state-1" aria-label="Show previous Freshness Scanner image">←</label>
+                <img src="img/portfolio/Freshness2.png" alt="[TODO]">
+                <label class="carousel-arrow" for="freshness-state-1" aria-label="Show next Freshness Scanner image">→</label>
+              </div>
+            </figure>
+          </div>
+        </div>
+        <p><strong>An accessibility-focused mobile feature for colorblind users, prototyped inside a complex design system for the CodePath x AmazonNext Design Challenge.</strong></p>
+        <details class="project-details">
+          <summary>See More</summary>
+          <p><strong>My role, team size, timeline:</strong> Lead Frontend Designer, team of 4, about 3 months (Nov 2024 to Jan 2025).</p>
+          <h4>What I did</h4>
+          <ul>
+            <li>Prototyped "Freshness Scanner," an accessibility enhancement for colorblind users.</li>
+            <li>Led frontend design decisions while working within a complex mobile design system.</li>
+            <li>Defended my design decisions to Amazon UX mentors, using data-driven iterations.</li>
+          </ul>
+          <p><strong>Result:</strong> Finalist in the CodePath x AmazonNext Design Challenge.</p>
+          <p><strong>What I'd do differently:</strong> Get feedback from colorblind users earlier for additional considerations, and document the reasoning behind each design iteration.</p>
+          <p><strong>Link:</strong> [TODO]</p>
+        </details>
+      </article>
+
+      <article class="project-card">
+        <h3>Gut-Health Chatbot: AI Chatbot for a Startup</h3>
+        <figure class="project-thumbnail">
+          <img src="assets/project-placeholder.svg" alt="[TODO]">
+        </figure>
+        <p><strong>An AI chatbot for The Root Remedy, a gut-health startup, built through Break Through Tech's AI Studio and handed over to the client.</strong></p>
+        <details class="project-details">
+          <summary>See More</summary>
+          <p><strong>My role, team size, timeline:</strong> AI/ML Developer and Project Manager, team of 5, one semester (Aug to Dec 2025).</p>
+          <h4>What I did</h4>
+          <ul>
+            <li>Ran weekly meetings with the client, the technical team, and our mentor, and turned the client's needs into scoped technical features.</li>
+            <li>Built the data cleaning and preprocessing pipelines for the chatbot.</li>
+            <li>Refined the Streamlit frontend, then presented and handed the finished product to the client.</li>
+          </ul>
+          <p><strong>Result:</strong> Delivered a working product to the client and received feedback to consider documenting the thought process and training biases.</p>
+          <p><strong>What I'd do differently:</strong> Define how to measure answer quality at the start, such as a fixed set of test questions the client reviews, so improvements are visible.</p>
+          <p><strong>Link:</strong> [TODO]</p>
+        </details>
+      </article>
+
+      <article class="project-card">
+        <h3>WorkAround: University Break Planner</h3>
+        <figure class="project-thumbnail">
+          <img src="assets/project-placeholder.svg" alt="[TODO]">
+        </figure>
+        <p><strong>A free web tool that compares 2026-27 academic breaks across 56 U.S. universities to find shared days off.</strong></p>
+        <details class="project-details">
+          <summary>See More</summary>
+          <p><strong>My role, team size, timeline:</strong> Solo personal project, Nov 2026 to present (intermittently). I'm building it with heavy AI assistance (Codex and GitHub Copilot). My role is directing the design, reviewing the generated code, and documenting how it works.</p>
+          <h4>What I did</h4>
+          <ul>
+            <li>I'm directing the design and scope: a static site with bundled, source-linked calendar data, manual date entry, and .ics/.csv import, with user data kept in the browser.</li>
+            <li>I'm studying how the system fits together: tests gate each deployment, and a weekly GitHub Actions job checks supported school pages and opens a pull request for review instead of changing the live site directly.</li>
+            <li>I'm documenting the architecture and tradeoffs in the README.</li>
+          </ul>
+          <p><strong>Result:</strong> The tool is live on GitHub Pages and covers 56 schools. It is not fully functional and may contain mistakes.</p>
+          <p><strong>What I'm working on:</strong> I'm testing it with real students and tracking whether they find a shared break. I'm extending the automated updater beyond the 2 of 56 schools it currently supports, and writing more of the core logic myself.</p>
+          <p><strong>Link:</strong> [TODO]</p>
+        </details>
+      </article>
+      </div>
+    </section>
+
+    <section id="additional" aria-labelledby="additional-title">
+      <h2 id="additional-title">Additional</h2>
+      <div class="additional-grid">
+        <article class="additional-card">
+          <h3>Fishy Suspects: Undersea Murder Mystery Visual Novel</h3>
+          <figure class="project-thumbnail">
+            <img src="assets/fishysuspects.png" alt="[TODO]">
+          </figure>
+          <p>A murder mystery visual novel set under the sea, made in Ren'Py for the itchio's 2026 Underwater Game Jam. I was project manager/programmer on a team with an artist, storywriter, and music composer. <a href="https://iwasella.itch.io/fishy-suspects">Play Fishy Suspects</a></p>
+        </article>
+        <article class="additional-card">
+          <h3>Unity game: pixel art and sound design</h3>
+          <div class="project-carousel" role="radiogroup" aria-label="See You Soon project images">
+            <input class="carousel-state" type="radio" name="see-you-soon-images" id="see-you-soon-state-1" data-slide="1" aria-label="Image 1 of 3" checked>
+            <input class="carousel-state" type="radio" name="see-you-soon-images" id="see-you-soon-state-2" data-slide="2" aria-label="Image 2 of 3">
+            <input class="carousel-state" type="radio" name="see-you-soon-images" id="see-you-soon-state-3" data-slide="3" aria-label="Image 3 of 3">
+            <div class="carousel-track">
+              <figure class="project-thumbnail carousel-slide">
+                <div class="carousel-image">
+                  <label class="carousel-arrow" for="see-you-soon-state-3" aria-label="Show previous See You Soon image">←</label>
+                  <img src="assets/see-you-soon-thumb.png" alt="[TODO]">
+                  <label class="carousel-arrow" for="see-you-soon-state-2" aria-label="Show next See You Soon image">→</label>
+                </div>
+              </figure>
+              <figure class="project-thumbnail carousel-slide">
+                <div class="carousel-image">
+                  <label class="carousel-arrow" for="see-you-soon-state-1" aria-label="Show previous See You Soon image">←</label>
+                  <img src="img/portfolio/SeeYouSoon1.png" alt="[TODO]">
+                  <label class="carousel-arrow" for="see-you-soon-state-3" aria-label="Show next See You Soon image">→</label>
+                </div>
+              </figure>
+              <figure class="project-thumbnail carousel-slide">
+                <div class="carousel-image">
+                  <label class="carousel-arrow" for="see-you-soon-state-2" aria-label="Show previous See You Soon image">←</label>
+                  <img src="img/portfolio/SeeYouSoon2.png" alt="[TODO]">
+                  <label class="carousel-arrow" for="see-you-soon-state-1" aria-label="Show next See You Soon image">→</label>
+                </div>
+              </figure>
+            </div>
+          </div>
+          <p>A 2D mini adventure revolved centered on friendship. Testing the combination of my programming, music, and art skills.  <a href="https://iwasella.itch.io/see-you-soon">Play See You Soon</a></p>
+        </article>
+      </div>
+    </section>
+    </main>
+
+  </div>
+</body>
+</html>
 

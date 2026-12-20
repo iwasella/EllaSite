@@ -1,9 +1,17 @@
-# Ella's Personal Website
+# Personal Portfolio — Version 5
 
-This repository contains the source code for my personal website.
+This repository contains my personal portfolio, built as a one-page site with plain HTML and CSS. It has no build step.
 
-[Visit the live website](https://iwasella.github.io/EllaSite/)
+## Run locally
 
-The current live version is Version 4.
+Open `index.html` in a browser.
 
-For the redesign story, screenshots, and links to previous versions, see [SITE_HISTORY.md](./SITE_HISTORY.md).
+## Deploy
+
+GitHub Pages publishes the `main` branch from the repository root.
+
+## Version history
+
+- [Changelog](CHANGELOG.md)
+- [Archived versions](docs/archive/VERSIONS.md)
+- [Version 4 Jekyll details](docs/archive/ver4-jekyll.md)
