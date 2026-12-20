@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="[TODO]">
   <title>Ella | Personal Tech Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,10 +23,7 @@
           <p><strong>What I've done:</strong> Contribute to projects in accessibility, healthcare, community outreach, energy data, and hopefully more to come.</p>
           <p><strong>What I Enjoy:</strong>Working on small, collaborative team on projects that help people.</p>
 
-          <ul class="plain-list">
-            <li>LinkedIn: [TODO]</li>
-            <li>GitHub: [TODO]</li>
-          </ul>
+          <p><a href="https://www.linkedin.com/in/ella-vu-245764255/">LinkedIn</a> | <a href="https://github.com/iwasella">GitHub</a></p>
         </div>
       </div>
     </section>
@@ -76,7 +74,6 @@
           </ul>
           <p><strong>Result:</strong> The client received feedback and redesign templates for SEO.</p>
           <p><strong>What I'd do differently:</strong> Measure the friction I was trying to reduce, for example with a quick test with real users before and after a change.</p>
-          <p><strong>Link:</strong> [TODO]</p>
         </details>
       </article>
 
@@ -114,15 +111,31 @@
           </ul>
           <p><strong>Result:</strong> Finalist in the CodePath x AmazonNext Design Challenge.</p>
           <p><strong>What I'd do differently:</strong> Get feedback from colorblind users earlier for additional considerations, and document the reasoning behind each design iteration.</p>
-          <p><strong>Link:</strong> [TODO]</p>
         </details>
       </article>
 
       <article class="project-card">
         <h3>Gut-Health Chatbot: AI Chatbot for a Startup</h3>
-        <figure class="project-thumbnail">
-          <img src="assets/project-placeholder.svg" alt="[TODO]">
-        </figure>
+        <div class="project-carousel" role="radiogroup" aria-label="Gut-Health Chatbot project images">
+          <input class="carousel-state" type="radio" name="gut-health-images" id="gut-health-state-1" data-slide="1" aria-label="Image 1 of 2" checked>
+          <input class="carousel-state" type="radio" name="gut-health-images" id="gut-health-state-2" data-slide="2" aria-label="Image 2 of 2">
+          <div class="carousel-track">
+            <figure class="project-thumbnail carousel-slide">
+              <div class="carousel-image">
+                <label class="carousel-arrow" for="gut-health-state-2" aria-label="Show previous Gut-Health Chatbot image">←</label>
+                <img src="assets/AIChatbot1.png" alt="[TODO]">
+                <label class="carousel-arrow" for="gut-health-state-2" aria-label="Show next Gut-Health Chatbot image">→</label>
+              </div>
+            </figure>
+            <figure class="project-thumbnail carousel-slide">
+              <div class="carousel-image">
+                <label class="carousel-arrow" for="gut-health-state-1" aria-label="Show previous Gut-Health Chatbot image">←</label>
+                <img src="assets/AIChatbot2.png" alt="[TODO]">
+                <label class="carousel-arrow" for="gut-health-state-1" aria-label="Show next Gut-Health Chatbot image">→</label>
+              </div>
+            </figure>
+          </div>
+        </div>
         <p><strong>An AI chatbot for The Root Remedy, a gut-health startup, built through Break Through Tech's AI Studio and handed over to the client.</strong></p>
         <details class="project-details">
           <summary>See More</summary>
@@ -135,14 +148,14 @@
           </ul>
           <p><strong>Result:</strong> Delivered a working product to the client and received feedback to consider documenting the thought process and training biases.</p>
           <p><strong>What I'd do differently:</strong> Define how to measure answer quality at the start, such as a fixed set of test questions the client reviews, so improvements are visible.</p>
-          <p><strong>Link:</strong> [TODO]</p>
+          <p><strong>Link:</strong> <a href="https://github.com/Break-Through-Tech-Ai-Root-Remedy/AI-Studio-Project">Project repository</a></p>
         </details>
       </article>
 
       <article class="project-card">
         <h3>WorkAround: University Break Planner</h3>
         <figure class="project-thumbnail">
-          <img src="assets/project-placeholder.svg" alt="[TODO]">
+          <img src="assets/WorkAround.png" alt="[TODO]">
         </figure>
         <p><strong>A free web tool that compares 2026-27 academic breaks across 56 U.S. universities to find shared days off.</strong></p>
         <details class="project-details">
@@ -156,7 +169,7 @@
           </ul>
           <p><strong>Result:</strong> The tool is live on GitHub Pages and covers 56 schools. It is not fully functional and may contain mistakes.</p>
           <p><strong>What I'm working on:</strong> I'm testing it with real students and tracking whether they find a shared break. I'm extending the automated updater beyond the 2 of 56 schools it currently supports, and writing more of the core logic myself.</p>
-          <p><strong>Link:</strong> [TODO]</p>
+          <p><strong>Link:</strong> <a href="https://github.com/iwasella/WorkAround">Project repository</a></p>
         </details>
       </article>
       </div>
@@ -173,7 +186,7 @@
           <p>A murder mystery visual novel set under the sea, made in Ren'Py for the itchio's 2026 Underwater Game Jam. I was project manager/programmer on a team with an artist, storywriter, and music composer. <a href="https://iwasella.itch.io/fishy-suspects">Play Fishy Suspects</a></p>
         </article>
         <article class="additional-card">
-          <h3>Unity game: pixel art and sound design</h3>
+          <h3>See You Soon: Browser-based Unity game</h3>
           <div class="project-carousel" role="radiogroup" aria-label="See You Soon project images">
             <input class="carousel-state" type="radio" name="see-you-soon-images" id="see-you-soon-state-1" data-slide="1" aria-label="Image 1 of 3" checked>
             <input class="carousel-state" type="radio" name="see-you-soon-images" id="see-you-soon-state-2" data-slide="2" aria-label="Image 2 of 3">
@@ -202,7 +215,7 @@
               </figure>
             </div>
           </div>
-          <p>A 2D mini adventure revolved centered on friendship. Testing the combination of my programming, music, and art skills.  <a href="https://iwasella.itch.io/see-you-soon">Play See You Soon</a></p>
+          <p>A 2D mini adventure centered on friendship. Testing the combination of my programming, music, and art skills.  <a href="https://iwasella.itch.io/see-you-soon">Play See You Soon</a></p>
         </article>
       </div>
     </section>

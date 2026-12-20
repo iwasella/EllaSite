@@ -53,6 +53,8 @@ https://github.com/user-attachments/assets/17aa2fd3-0293-4c83-ae5a-10822fa3ccee
 # Version 4
 [Browse Version 4 files](https://github.com/iwasella/EllaSite/tree/archive-ver4)
 
+[Watch the Version 4 site recording](assets/recordings/version-4-site-recording.mov)
+
 I wanted to go go back to a minimalist feel as the retro vibe was getting-- retro lol! I first made my wireframe on Canva (Figma was getting boring for me). This became only an ideas page, and I ended up scraping most of it.
 
 I  decide to scale back, making my website using Jekyll. I used a free Jekyll theme called Agency. I went off script from my original wireframe, and chose for a simple one-page scroll design.
