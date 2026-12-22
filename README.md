@@ -2,6 +2,8 @@
 
 This repository contains my personal portfolio, built as a one-page site with plain HTML and CSS. It has no build step.
 
+I also-- used Github Copilot for most of the programming, and directed it with my creative vision for this version.. 
+
 ## Run locally
 
 Open `index.html` in a browser.
